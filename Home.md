@@ -6,3 +6,6 @@ I downloaded it from [Magento Website](https://magento.com/products/open-source)
 
 ## Content
 1. [Install Magento and Database](https://github.com/plutosolutions/magento/wiki/Setup-Magento)
+
+## Successful Installation 
+![](https://github.com/plutosolutions/plutoSolutions-common/blob/master/magento/index%20page.PNG)
