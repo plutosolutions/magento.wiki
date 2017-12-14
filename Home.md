@@ -13,6 +13,3 @@ We are living in Chiang Mai, a creative city of Northern Thailand.
 * Facebook: https://www.facebook.com/plutosols
 * Email: contact@plutosols.com
 * LinkedIn: www.linkedin.com/in/kajornjit
-
-## Successful Installation 
-![](https://github.com/plutosolutions/plutoSolutions-common/blob/master/magento/index%20page.PNG)
