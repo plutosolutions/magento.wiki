@@ -1,7 +1,7 @@
 Magento Open Source, A Flexible, Open Source Commerce Platform for Developers and Small Businesses. I downloaded it from [Magento Website](https://magento.com/products/open-source) and setting up in PHP development.
 
 ## Content
-1. [Install Magento and Database](https://github.com/plutosolutions/magento/wiki/Install-Magento)
+1. [Installation](https://github.com/plutosolutions/magento/wiki/Installation)
 
 ## About
 We are living in Chiang Mai of Northern Thailand and working about Remote work, full stack development, offshore development, website development, ASP.NET MVC, ASP.NET Core, C#.NET, Angular, React, webpack, modern JavaScript. Feel free to contact us. 
