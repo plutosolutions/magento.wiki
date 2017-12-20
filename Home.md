@@ -9,5 +9,4 @@
 
 Magento Open Source, A Flexible, Open Source Commerce Platform for Developers and Small Businesses. We're setting up for PHP development.
 
-## Content
-1. [Installation](https://github.com/plutosolutions/magento/wiki/Installation)
+[Installation](https://github.com/plutosolutions/magento/wiki/Installation)
